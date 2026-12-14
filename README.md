@@ -301,15 +301,3 @@ user-auth-app/
 - **Monitoring**: Add Spring Boot Actuator (`/actuator/health`) for health checks.
 
 ---
-
-## 🪪 License
-
-This project is licensed under the **MIT License**.  
-See [LICENSE](LICENSE) for details.
-
-You are free to use, modify, and distribute it for learning, personal, or commercial purposes.
-
----
-
-⭐ **If this project helped you, consider giving it a star!**  
-[GitHub Repo](https://github.com/AadityaUoHyd/user-auth-app) | [Issues](https://github.com/AadityaUoHyd/user-auth-app/issues) | [Contribute](https://github.com/your-username/user-auth-app/pulls)
